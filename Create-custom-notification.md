@@ -51,7 +51,7 @@ Step by step guide to show and create custom WPF toast notification.
 > **notice that:** when any property of the configuration object set to null it will use the default value except **displayDuration** property must be `TimeSpan.Zero` to use the default value.
 
 * If you are using Code-Behind you need to do the following steps:
-  * Create `INotificationDialogService` into your viewModel.
+  * Create `INotificationDialogService` object.
   * Create `MailNotification` object.
   * Create NotificationConfiguration object with TemplateName equal to the name of your dataTemplate.                     
 `var configuration = new NotificationConfiguration(TimeSpan.Zero, null, null, "MailNotificationTemplate");` 
