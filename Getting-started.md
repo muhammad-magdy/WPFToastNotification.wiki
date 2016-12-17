@@ -20,8 +20,8 @@ Step by step guide to display the toast notification with the default style.
 * If you are using MVVM pattern you need to do the following steps:
   * Inject `INotificationDialogService` into your viewModel.
   * Create `Notification` object with your `Title`, `Message` and optional `ImgURL` (if null it will display the default predefined image).
-  * Finally call the `NotificationDialogServiceObject.Show(NotificationObject)` method with notification object.
+  * Finally call the `NotificationDialogServiceObject.ShowNotificationWindow(NotificationObject)` method with notification object.
 * If you are using Code-Behind you need to do the following steps:
   * Create `INotificationDialogService` object.
   * Create `Notification` object with your `Title`, `Message` and optional `ImgURL` (if null it will display the default predefined image).
-  * Finally call the `NotificationDialogServiceObject.Show(NotificationObject)` method with notification object.
+  * Finally call the `NotificationDialogServiceObject.ShowNotificationWindow(NotificationObject)` method with notification object.
